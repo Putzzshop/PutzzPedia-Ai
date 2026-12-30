@@ -1,0 +1,13 @@
+{
+  "name": "iwaw-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proxy backend untuk IWAW AI API — menyimpan API key di environment, bukan di frontend.",
+  "main": "iwaw-proxy.js",
+  "scripts": {
+    "start": "node iwaw-proxy.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
